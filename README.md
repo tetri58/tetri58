@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Kyotaro Higuchi
 
-<!--
-**tetri58/tetri58** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- Computer Science student at Chuo University
+- Aspiring Software Engineer
+- Interested in Backend Development and Algorithms
 
-Here are some ideas to get you started:
+## Technologies I've Used
+- C++
+- JavaScript / Node.js / Express
+- PHP / WordPress
+- SQLite / MySQL
+- Git / GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- Corporate Website Development
+- Business Management Application
+- AtCoder Review Management Application
+
+## Currently Learning
+- Data Structures and Algorithms
+- Backend Development
+- Computer Science Fundamentals
